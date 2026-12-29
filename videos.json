@@ -15,6 +15,148 @@
   "height": 1440,
   "bytes": 1504820926
  },
+ "mosaics": [
+  {
+   "id": "build",
+   "title": "Build the network",
+   "caption": "Draw a line on a real city, take over the real network of London, design the stations, see it all as a diagram. Then pick another of 937 cities.\n\nThe other players shown in New York were set up for the video.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Draw a line on a real city, take over the real network of London, design the stations, see it all as a diagram. Then pick another of 937 cities.\n\nThe other players shown in New York were set up for the video.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_build.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_build.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_build.jpg",
+   "seconds": 37.1,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 52538302
+  },
+  {
+   "id": "transit",
+   "title": "From the street to the seat",
+   "caption": "Into Grand Central, down the stairs, through the door of the train. Then the driver's cab, a bus, the cable car of Rio and a platform in Paris.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Into Grand Central, down the stairs, through the door of the train. Then the driver's cab, a bus, the cable car of Rio and a platform in Paris.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_transit.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_transit.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_transit.jpg",
+   "seconds": 37.1,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 47854865
+  },
+  {
+   "id": "land",
+   "title": "Everything you can drive or ride",
+   "caption": "A convertible in Havana, a horse by the pyramids, a tuk-tuk in Bangkok, a scooter, a mototaxi, a bicycle and a car. From the seat and from outside, side by side.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "A convertible in Havana, a horse by the pyramids, a tuk-tuk in Bangkok, a scooter, a mototaxi, a bicycle and a car. From the seat and from outside, side by side.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_land.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_land.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_land.jpg",
+   "seconds": 37.1,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 59103601
+  },
+  {
+   "id": "water",
+   "title": "On the water",
+   "caption": "Jet ski, yacht, windsurf, kitesurf, rowing boat, the deck of a cruise ship, and skating when the lake freezes.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Jet ski, yacht, windsurf, kitesurf, rowing boat, the deck of a cruise ship, and skating when the lake freezes.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_water.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_water.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_water.jpg",
+   "seconds": 37.1,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 50328892
+  },
+  {
+   "id": "air",
+   "title": "In the air",
+   "caption": "Helicopter, hang glider, paraglider, jet, twin-engine plane and hot-air balloon.\n\nThe routes of the helicopter and the planes were set up for the video.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Helicopter, hang glider, paraglider, jet, twin-engine plane and hot-air balloon.\n\nThe routes of the helicopter and the planes were set up for the video.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_air.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_air.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_air.jpg",
+   "seconds": 31.2,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 40866922
+  },
+  {
+   "id": "world",
+   "title": "937 cities",
+   "caption": "London, Rio de Janeiro, Cairo, New York, Stockholm, Nairobi. And 931 more to explore.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "London, Rio de Janeiro, Cairo, New York, Stockholm, Nairobi. And 931 more to explore.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_world.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_world.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_world.jpg",
+   "seconds": 37.1,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 59230140
+  },
+  {
+   "id": "styles",
+   "title": "Five ways to see it",
+   "caption": "Cartoon, anime, pencil, cyberpunk, or just as it is.\n\nImage filters are part of the Transit Mundi Pass.\n\nFree to play, in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Cartoon, anime, pencil, cyberpunk, or just as it is.\n\nImage filters are part of the Transit Mundi Pass.\n\nFree to play, in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_styles.mp4",
+   "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_styles.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_styles.jpg",
+   "seconds": 27.5,
+   "width": 1920,
+   "height": 1080,
+   "bytes": 44770321
+  }
+ ],
  "videos": [
   {
    "number": 1,
