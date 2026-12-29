@@ -5,15 +5,15 @@
  "count": 32,
  "presentation": {
   "title": "Transit Mundi: run the real public transport of 937 cities, in your browser",
-  "description": "Run the metro, trains, trams, buses, ferries and flights of real cities, from the whole globe down to a seat by the window. Real networks in 937 cities, 126,000 lines and 1.44 million stops. Draw lines, design stations, set timetables, play with friends or against them, or just walk around, skate on a frozen bay and take the bus home.\n\nFree to play, in your browser: https://transitmundi.com\nAdvanced transport tools have a free trial, then need the Transit Mundi Pass. Image filters are part of the Pass.\n\nEverything is filmed in the game. The buildings are generated from open data; a small number of landmarks are models made for the game. The other players shown in New York, and the route of the helicopter and the jet, were set up for the video.\n\nMap data © OpenStreetMap contributors. Satellite scene: Powered by Esri | Esri, Maxar, Earthstar Geographics, and the GIS User Community. All sources are listed in the game under Credits.",
+  "description": "Run the metro, trains, trams, buses, ferries and flights of real cities, from the whole globe down to a seat by the window. Real networks in 937 cities, 126,000 lines and 1.44 million stops. Draw lines, design stations, set timetables, and play with friends or against them. Walk from the street into Grand Central and down to the train without a cut. And take control of everything that moves: cars, tuk-tuks, carriages, bicycles, boats, surfboards, balloons, helicopters and planes.\n\nFree to play, in your browser: https://transitmundi.com\nAdvanced transport tools have a free trial, then need the Transit Mundi Pass. Image filters are part of the Pass.\n\nEverything is filmed in the game. The buildings are generated from open data; a small number of landmarks are models made for the game. The other players shown in New York, and the routes of the helicopter and the planes, were set up for the video.\n\nMap data © OpenStreetMap contributors. All sources are listed in the game under Credits.",
   "text_for_x": "Real metro, real buses, real ferries, 937 cities, one browser tab. Transit Mundi is free to play: transitmundi.com",
   "video": "https://github.com/Gread/transitmundi-videos/releases/download/presentation/transit_mundi_presentation_1440p.mp4",
   "video_1080p": "https://github.com/Gread/transitmundi-videos/releases/download/presentation/transit_mundi_presentation_1080p.mp4",
   "still": "https://gread.github.io/transitmundi-videos/stills/presentation.jpg",
-  "seconds": 237.2,
+  "seconds": 266.5,
   "width": 2560,
   "height": 1440,
-  "bytes": 1243522751
+  "bytes": 1504820926
  },
  "videos": [
   {
