@@ -2,7 +2,7 @@
 <style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#0b1020;color:#eef2fb}header{max-width:1200px;margin:0 auto;padding:40px 20px 12px}h1{margin:0 0 6px;font-size:30px;line-height:1.2}header p{margin:0;color:#aab6d0}a{color:#ffb52e}
 section{max-width:1160px;margin:20px auto 0;background:#141b31;border-radius:14px;overflow:hidden}section img{display:block;width:100%;height:auto}section>div{padding:16px 18px 18px}section .cap{max-width:80ch}@media(max-width:1200px){section{margin:20px 20px 0}}
 main{max-width:1200px;margin:0 auto;padding:20px;display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}article{background:#141b31;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}video{width:100%;aspect-ratio:9/16;background:#000;display:block}article div{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}h2{margin:0 0 8px;font-size:18px}h2 span{color:#ffb52e}.cap{margin:0 0 14px;white-space:pre-line;color:#cdd6ea;font-size:15px;overflow-wrap:anywhere}.act{margin:auto 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.act a,.act button{font:inherit;font-size:14px;padding:8px 12px;border-radius:8px;border:0;background:#ffb52e;color:#141b31;text-decoration:none;font-weight:600;cursor:pointer}.act button{background:#27325a;color:#eef2fb}.act a:focus-visible,.act button:focus-visible{outline:3px solid #fff}small{color:#8f9cba}</style></head><body>
-<header><h1>Transit Mundi: videos</h1><p>The presentation and 56 vertical videos with their texts, ready to post. List for programs: <a href="videos.json">videos.json</a>. Game: <a href="https://transitmundi.com">transitmundi.com</a></p></header>
+<header><h1>Transit Mundi: videos</h1><p>The presentation and 55 vertical videos with their texts, ready to post. List for programs: <a href="videos.json">videos.json</a>. Game: <a href="https://transitmundi.com">transitmundi.com</a></p></header>
 <section id="presentation"><img src="stills/presentation.jpg" alt="A picture from the presentation" width="1280" height="720">
 <div><h2>Presentation, 4:26</h2><p class="cap">Transit Mundi: run the real public transport of 937 cities, in your browser
 
@@ -345,11 +345,5 @@ Free in your browser: transitmundi.com
 Free in your browser: transitmundi.com
 
 #transit #citybuilder #trains #indiegame #browsergame</p><p class="act"><a href="videos/56_anime_metro.mp4" download>Download</a><button type="button">Copy text</button><small>8 s · 8 MB</small></p></div></article>
-<article id="v57"><video controls preload="none" playsinline poster="stills/57_anime_or_cartoon.jpg" src="videos/57_anime_or_cartoon.mp4"></video>
-<div><h2><span>57</span> Anime or cartoon</h2><p class="cap">Anime, or cartoon? Same city, one click apart.
-
-Free in your browser: transitmundi.com
-
-#transit #citybuilder #trains #indiegame #browsergame</p><p class="act"><a href="videos/57_anime_or_cartoon.mp4" download>Download</a><button type="button">Copy text</button><small>7 s · 10 MB</small></p></div></article>
 </main>
 <script>document.addEventListener('click',(e)=>{const b=e.target.closest('.act button');if(!b)return;const was=b.textContent;navigator.clipboard.writeText(b.dataset.x||b.closest('article,section').querySelector('.cap').textContent).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent=was,1500)})})</script></body></html>
