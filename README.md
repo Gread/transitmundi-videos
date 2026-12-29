@@ -1,8 +1,8 @@
 # Transit Mundi: videos
 
-The presentation (4:26, 1440p and 1080p) and 32 vertical videos (1080 × 1920) of the game [Transit Mundi](https://transitmundi.com), with the text for each post.
+The presentation (4:26, 1440p and 1080p) and 49 vertical videos (1080 × 1920) of the game [Transit Mundi](https://transitmundi.com), with the text for each post.
 
 - Page: https://gread.github.io/transitmundi-videos/
 - List for programs: https://gread.github.io/transitmundi-videos/videos.json (`post_text` is the caption with its hashtags, `video` the file to post)
 
-Map data © OpenStreetMap contributors. The satellite scenes (number 14): Powered by Esri | Esri, Maxar, Earthstar Geographics, and the GIS User Community.
+Map data © OpenStreetMap contributors. The satellite scenes (numbers 14 and 37): Powered by Esri | Esri, Maxar, Earthstar Geographics, and the GIS User Community.
