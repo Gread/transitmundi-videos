@@ -2,7 +2,7 @@
  "game": "Transit Mundi",
  "website": "https://transitmundi.com",
  "language": "en",
- "count": 49,
+ "count": 56,
  "presentation": {
   "title": "Transit Mundi: run the real public transport of 937 cities, in your browser",
   "description": "Run the metro, trains, trams, buses, ferries and flights of real cities, from the whole globe down to a seat by the window. Real networks in 937 cities, 126,000 lines and 1.44 million stops. Draw lines, design stations, set timetables, and play with friends or against them. Walk from the street into Grand Central and down to the train without a cut. And take control of everything that moves: cars, tuk-tuks, carriages, bicycles, boats, surfboards, balloons, helicopters and planes.\n\nFree to play, in your browser: https://transitmundi.com\nAdvanced transport tools have a free trial, then need the Transit Mundi Pass. Image filters are part of the Pass.\n\nEverything is filmed in the game. The buildings are generated from open data; a small number of landmarks are models made for the game. The other players shown in New York, and the routes of the helicopter and the planes, were set up for the video.\n\nMap data © OpenStreetMap contributors. All sources are listed in the game under Credits.",
@@ -995,6 +995,146 @@
    "width": 1080,
    "height": 1920,
    "bytes": 15403977
+  },
+  {
+   "number": 50,
+   "id": "50_catch_the_bus",
+   "place": "London",
+   "caption": "You can catch any bus in this game. Step on, find a seat, and watch the city go by.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "You can catch any bus in this game. Step on, find a seat, and watch the city go by.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/50_catch_the_bus.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/50_catch_the_bus.jpg",
+   "seconds": 9.8,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 11770206
+  },
+  {
+   "number": 51,
+   "id": "51_catch_the_metro",
+   "place": "Paris",
+   "caption": "Wait on the platform, step in between the people, and take a seat. Where are we going?\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Wait on the platform, step in between the people, and take a seat. Where are we going?\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/51_catch_the_metro.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/51_catch_the_metro.jpg",
+   "seconds": 8.8,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 9108970
+  },
+  {
+   "number": 52,
+   "id": "52_holding_on",
+   "place": "Tokyo",
+   "caption": "Look at their hands. Everyone standing on this train is really holding on to something.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Look at their hands. Everyone standing on this train is really holding on to something.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/52_holding_on.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/52_holding_on.jpg",
+   "seconds": 8.6,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 8037742
+  },
+  {
+   "number": 54,
+   "id": "54_anime_cities",
+   "place": "Anime style",
+   "caption": "What if your city was an anime? Tell me your city, and I'll film it next.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "What if your city was an anime? Tell me your city, and I'll film it next.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/54_anime_cities.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/54_anime_cities.jpg",
+   "seconds": 7.7,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 13906824
+  },
+  {
+   "number": 55,
+   "id": "55_cartoon_planet",
+   "place": "Cartoon style",
+   "caption": "The whole planet, but it's a cartoon. And yes, the buses still run on time.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "The whole planet, but it's a cartoon. And yes, the buses still run on time.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/55_cartoon_planet.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/55_cartoon_planet.jpg",
+   "seconds": 11.2,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 16278981
+  },
+  {
+   "number": 56,
+   "id": "56_anime_metro",
+   "place": "Paris",
+   "caption": "Every anime has this scene. The train comes in, the doors open, and somebody steps inside.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Every anime has this scene. The train comes in, the doors open, and somebody steps inside.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/56_anime_metro.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/56_anime_metro.jpg",
+   "seconds": 7.8,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 8405291
+  },
+  {
+   "number": 57,
+   "id": "57_anime_or_cartoon",
+   "place": "Anime or cartoon",
+   "caption": "Anime, or cartoon? Same city, one click apart.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Anime, or cartoon? Same city, one click apart.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/57_anime_or_cartoon.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/57_anime_or_cartoon.jpg",
+   "seconds": 7.1,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 9771679
   }
  ]
 }
