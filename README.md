@@ -1,6 +1,6 @@
 # Transit Mundi: videos
 
-The presentation (4:26, 1440p and 1080p) and 55 vertical videos (1080 × 1920) of the game [Transit Mundi](https://transitmundi.com), with the text for each post.
+The presentation (4:26, 1440p and 1080p) and 57 vertical videos (1080 × 1920) of the game [Transit Mundi](https://transitmundi.com), with the text for each post.
 
 - Page: https://gread.github.io/transitmundi-videos/
 - List for programs: https://gread.github.io/transitmundi-videos/videos.json (`post_text` is the caption with its hashtags, `video` the file to post)

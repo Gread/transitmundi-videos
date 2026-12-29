@@ -2,7 +2,7 @@
  "game": "Transit Mundi",
  "website": "https://transitmundi.com",
  "language": "en",
- "count": 55,
+ "count": 57,
  "presentation": {
   "title": "Transit Mundi: run the real public transport of 937 cities, in your browser",
   "description": "Run the metro, trains, trams, buses, ferries and flights of real cities, from the whole globe down to a seat by the window. Real networks in 937 cities, 126,000 lines and 1.44 million stops. Draw lines, design stations, set timetables, and play with friends or against them. Walk from the street into Grand Central and down to the train without a cut. And take control of everything that moves: cars, tuk-tuks, carriages, bicycles, boats, surfboards, balloons, helicopters and planes.\n\nFree to play, in your browser: https://transitmundi.com\nAdvanced transport tools have a free trial, then need the Transit Mundi Pass. Image filters are part of the Pass.\n\nEverything is filmed in the game. The buildings are generated from open data; a small number of landmarks are models made for the game. The other players shown in New York, and the routes of the helicopter and the planes, were set up for the video.\n\nMap data © OpenStreetMap contributors. All sources are listed in the game under Credits.",
@@ -1057,6 +1057,26 @@
    "bytes": 8037742
   },
   {
+   "number": 53,
+   "id": "53_anime_tokyo",
+   "place": "Tokyo",
+   "caption": "This is Tokyo, drawn as an anime. And you can walk around in all of it.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "This is Tokyo, drawn as an anime. And you can walk around in all of it.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/53_anime_tokyo.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/53_anime_tokyo.jpg",
+   "seconds": 9.3,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 13776770
+  },
+  {
    "number": 54,
    "id": "54_anime_cities",
    "place": "Anime style",
@@ -1115,6 +1135,26 @@
    "width": 1080,
    "height": 1920,
    "bytes": 8405291
+  },
+  {
+   "number": 57,
+   "id": "57_anime_or_cartoon",
+   "place": "Anime or cartoon",
+   "caption": "Anime, or cartoon? Same city, one click apart.\n\nFree in your browser: transitmundi.com",
+   "hashtags": [
+    "#transit",
+    "#citybuilder",
+    "#trains",
+    "#indiegame",
+    "#browsergame"
+   ],
+   "post_text": "Anime, or cartoon? Same city, one click apart.\n\nFree in your browser: transitmundi.com\n\n#transit #citybuilder #trains #indiegame #browsergame",
+   "video": "https://gread.github.io/transitmundi-videos/videos/57_anime_or_cartoon.mp4",
+   "still": "https://gread.github.io/transitmundi-videos/stills/57_anime_or_cartoon.jpg",
+   "seconds": 7.1,
+   "width": 1080,
+   "height": 1920,
+   "bytes": 9540069
   }
  ]
 }
