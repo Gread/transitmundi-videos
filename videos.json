@@ -13,7 +13,7 @@
   "seconds": 266.5,
   "width": 2560,
   "height": 1440,
-  "bytes": 1504820926
+  "bytes": 1638170575
  },
  "mosaics": [
   {
@@ -31,10 +31,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_build.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_build.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_build.jpg",
-   "seconds": 37.1,
+   "seconds": 38.5,
    "width": 1920,
    "height": 1080,
-   "bytes": 52538302
+   "bytes": 56533516
   },
   {
    "id": "transit",
@@ -51,10 +51,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_transit.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_transit.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_transit.jpg",
-   "seconds": 43.1,
+   "seconds": 44.0,
    "width": 1920,
    "height": 1080,
-   "bytes": 62429469
+   "bytes": 66370827
   },
   {
    "id": "land",
@@ -71,10 +71,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_land.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_land.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_land.jpg",
-   "seconds": 37.1,
+   "seconds": 38.5,
    "width": 1920,
    "height": 1080,
-   "bytes": 59103601
+   "bytes": 60385923
   },
   {
    "id": "water",
@@ -91,10 +91,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_water.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_water.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_water.jpg",
-   "seconds": 37.1,
+   "seconds": 38.5,
    "width": 1920,
    "height": 1080,
-   "bytes": 50328892
+   "bytes": 53429884
   },
   {
    "id": "air",
@@ -111,10 +111,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_air.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_air.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_air.jpg",
-   "seconds": 31.2,
+   "seconds": 32.1,
    "width": 1920,
    "height": 1080,
-   "bytes": 40866922
+   "bytes": 43380471
   },
   {
    "id": "world",
@@ -131,10 +131,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_world.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_world.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_world.jpg",
-   "seconds": 37.1,
+   "seconds": 38.5,
    "width": 1920,
    "height": 1080,
-   "bytes": 61192050
+   "bytes": 64505176
   },
   {
    "id": "styles",
@@ -151,10 +151,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_styles.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_styles.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_styles.jpg",
-   "seconds": 27.5,
+   "seconds": 28.4,
    "width": 1920,
    "height": 1080,
-   "bytes": 44770321
+   "bytes": 46324906
   }
  ],
  "videos": [
@@ -781,7 +781,7 @@
   {
    "number": 32,
    "id": "32_door_to_door",
-   "place": "Paris",
+   "place": "Paris: from your door to the Eiffel Tower",
    "caption": "From your front door to the Eiffel Tower: on foot, by bus 57 and by metro line 6, the whole way in thirty seconds. Any two places, any city.\n\nFree in your browser: transitmundi.com",
    "hashtags": [
     "#transit",
@@ -1096,7 +1096,7 @@
    "seconds": 11.5,
    "width": 1080,
    "height": 1920,
-   "bytes": 20692309
+   "bytes": 20148930
   },
   {
    "number": 48,
