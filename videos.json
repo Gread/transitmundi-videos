@@ -3,6 +3,116 @@
  "website": "https://transitmundi.com",
  "language": "en",
  "count": 57,
+ "press_kit": {
+  "logos": [
+   {
+    "id": "transit-mundi-logo-main-on-dark",
+    "name": "Main logo",
+    "use": "White lettering, for dark backgrounds",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-main-on-dark.png",
+    "width": 2209,
+    "height": 535,
+    "bytes": 326328,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-main-on-dark-large.png",
+     "width": 4096,
+     "height": 992,
+     "bytes": 909161
+    }
+   },
+   {
+    "id": "transit-mundi-logo-main-on-light",
+    "name": "Main logo",
+    "use": "Navy lettering, for light backgrounds",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-main-on-light.png",
+    "width": 2209,
+    "height": 535,
+    "bytes": 463814,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-main-on-light-large.png",
+     "width": 4096,
+     "height": 992,
+     "bytes": 1020202
+    }
+   },
+   {
+    "id": "transit-mundi-logo-compact-on-dark",
+    "name": "Compact logo",
+    "use": "White lettering, for dark backgrounds",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-compact-on-dark.png",
+    "width": 2038,
+    "height": 419,
+    "bytes": 182967,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-compact-on-dark-large.png",
+     "width": 4096,
+     "height": 842,
+     "bytes": 608802
+    }
+   },
+   {
+    "id": "transit-mundi-logo-compact-on-light",
+    "name": "Compact logo",
+    "use": "Navy lettering, for light backgrounds",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-compact-on-light.png",
+    "width": 2038,
+    "height": 419,
+    "bytes": 304967,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-compact-on-light-large.png",
+     "width": 4096,
+     "height": 842,
+     "bytes": 717990
+    }
+   },
+   {
+    "id": "transit-mundi-logo-illustrated",
+    "name": "Illustrated logo",
+    "use": "For covers, thumbnails and posters",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-illustrated.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1118966,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logo-illustrated-large.png",
+     "width": 4096,
+     "height": 2731,
+     "bytes": 4376841
+    }
+   },
+   {
+    "id": "transit-mundi-icon",
+    "name": "Icon, rounded",
+    "use": "For small sizes, on any background",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-icon.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1132165,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-icon-large.png",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1986845
+    }
+   },
+   {
+    "id": "transit-mundi-icon-square",
+    "name": "Icon, square",
+    "use": "For profile pictures and app lists that round the corners themselves",
+    "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-icon-square.png",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1130218,
+    "large": {
+     "file": "https://gread.github.io/transitmundi-videos/press/transit-mundi-icon-square-large.png",
+     "width": 2048,
+     "height": 2048,
+     "bytes": 1967708
+    }
+   }
+  ],
+  "zip": "https://gread.github.io/transitmundi-videos/press/transit-mundi-logos.zip"
+ },
  "presentation": {
   "title": "Transit Mundi: run the real public transport of 937 cities, in your browser",
   "description": "Run the metro, trains, trams, buses, ferries and flights of real cities, from the whole globe down to a seat by the window. Real networks in 937 cities, 126,000 lines and 1.44 million stops. Draw lines, design stations, set timetables, and play with friends or against them. Walk from the street into Grand Central and down to the train without a cut. And take control of everything that moves: cars, tuk-tuks, carriages, bicycles, boats, surfboards, balloons, helicopters and planes.\n\nFree to play, in your browser: https://transitmundi.com\nAdvanced transport tools have a free trial, then need the Transit Mundi Pass. Image filters are part of the Pass.\n\nEverything is filmed in the game. The buildings are generated from open data; a small number of landmarks are models made for the game. The other players shown in New York, and the routes of the helicopter and the planes, were set up for the video.\n\nMap data © OpenStreetMap contributors. All sources are listed in the game under Credits.",
