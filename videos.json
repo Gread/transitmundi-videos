@@ -51,10 +51,10 @@
    "video": "https://github.com/Gread/transitmundi-videos/releases/download/mosaics/mosaic_transit.mp4",
    "video_720p": "https://gread.github.io/transitmundi-videos/mosaics/mosaic_transit.mp4",
    "still": "https://gread.github.io/transitmundi-videos/stills/mosaic_transit.jpg",
-   "seconds": 37.1,
+   "seconds": 43.1,
    "width": 1920,
    "height": 1080,
-   "bytes": 47854865
+   "bytes": 62320287
   },
   {
    "id": "land",
@@ -134,7 +134,7 @@
    "seconds": 37.1,
    "width": 1920,
    "height": 1080,
-   "bytes": 59230140
+   "bytes": 61192050
   },
   {
    "id": "styles",
